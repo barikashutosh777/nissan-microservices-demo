@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/nissan_demo
+    username: root
+    password: Ashu1234@  # change if your password is different
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
